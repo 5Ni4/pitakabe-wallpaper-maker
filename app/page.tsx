@@ -991,6 +991,16 @@ export default function Home() {
                 <ArrowDownToLine size={17} />
                 PNGをダウンロード
               </a>
+              <a
+                className="download-link"
+                href="https://twitter.com/intent/tweet?text=%E3%81%B4%E3%81%9F%E5%A3%81%E3%81%A7%E3%82%B9%E3%82%AF%E3%82%B7%E3%83%A7%E3%82%92iPhone%E3%81%AE%E5%A3%81%E7%B4%99%E3%81%AB%E3%80%82&amp;hashtags=%E3%81%B4%E3%81%9F%E5%A3%81&amp;url=https%3A%2F%2Fpitakabe-wallpaper-maker.r524.workers.dev%2F"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <ArrowUpRight size={17} aria-hidden="true" />
+                Xで共有
+              </a>
+              <p className="save-tip">壁紙を投稿するときは、保存したPNGをXの投稿画面で添付してください。</p>
               <p className="save-tip">
                 iPhoneでは上の画像を長押しして保存することもできます。壁紙の設定画面で位置と拡大率を確認してください。
               </p>
