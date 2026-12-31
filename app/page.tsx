@@ -901,12 +901,12 @@ export default function Home() {
           <span className="footer-contact">
             改善要望、ご感想は{' '}
             <a
-              href="https://x.com/R5ni4"
+              href="https://x.com/524party"
               target="_blank"
               rel="noreferrer"
-              aria-label="Xの@R5ni4を開く"
+              aria-label="Xの@524partyを開く"
             >
-              @R5ni4
+              @524party
             </a>
           </span>
         </footer>
